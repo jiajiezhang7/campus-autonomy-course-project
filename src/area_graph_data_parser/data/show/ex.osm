@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osm version='0.6' generator='JOSM'>
+  <node id='-166962' action='modify' visible='true' lat='0.04725615812' lon='-0.05188129787' />
+  <node id='-166963' action='modify' visible='true' lat='0.04697829388' lon='0.02353108091' />
+  <node id='-166970' action='modify' visible='true' lat='0.00051951314' lon='0.02335989895' />
+  <node id='-166972' action='modify' visible='true' lat='0.00060243614' lon='-0.00209555707' />
+  <node id='-166973' action='modify' visible='true' lat='0.00071484769' lon='-0.02507132174' />
+  <node id='-166974' action='modify' visible='true' lat='0.00070244167' lon='-0.03131603188' />
+  <node id='-166975' action='modify' visible='true' lat='0.00079737747' lon='-0.05205247984' />
+  <node id='-166985' action='modify' visible='true' lat='-0.00870180743' lon='-0.02505261418' />
+  <node id='-166986' action='modify' visible='true' lat='-0.00865616334' lon='-0.00207716351' />
+  <node id='-166988' action='modify' visible='true' lat='0.00062148307' lon='0.00749192286' />
+  <node id='-166989' action='modify' visible='true' lat='-0.00845205538' lon='0.00750994877' />
+  <node id='-166990' action='modify' visible='true' lat='-0.00832580767' lon='0.07105811683' />
+  <node id='-166991' action='modify' visible='true' lat='-0.09542893257' lon='0.07123115999' />
+  <node id='-166992' action='modify' visible='true' lat='-0.09557171239' lon='-0.00063872847' />
+  <node id='-166993' action='modify' visible='true' lat='-0.11127422229' lon='-0.00060753309' />
+  <node id='-166994' action='modify' visible='true' lat='-0.11132796151' lon='-0.02765781145' />
+  <node id='-166995' action='modify' visible='true' lat='-0.09449112261' lon='-0.02769126034' />
+  <node id='-166996' action='modify' visible='true' lat='-0.09465689076' lon='-0.11113258365' />
+  <node id='-166997' action='modify' visible='true' lat='-0.06556983138' lon='-0.1111903694' />
+  <node id='-166999' action='modify' visible='true' lat='-0.00907600454' lon='-0.11130260266' />
+  <node id='-167000' action='modify' visible='true' lat='-0.00891706158' lon='-0.03129692133' />
+  <node id='-167141' action='modify' visible='true' lat='-0.06559789995' lon='-0.11892478525' />
+  <node id='-167142' action='modify' visible='true' lat='-0.11219895502' lon='-0.11843468053' />
+  <node id='-167143' action='modify' visible='true' lat='-0.11238004615' lon='-0.17312582536' />
+  <node id='-167144' action='modify' visible='true' lat='-0.01643832415' lon='-0.1734435046' />
+  <node id='-167145' action='modify' visible='true' lat='-0.01625952175' lon='-0.119443678' />
+  <node id='-167146' action='modify' visible='true' lat='-0.04887397414' lon='-0.11910067116' />
+  <node id='-167147' action='modify' visible='true' lat='-0.04884957556' lon='-0.11122358664' />
+  <way id='-126830' action='modify' visible='true'>
+    <nd ref='-166962' />
+    <nd ref='-166963' />
+    <nd ref='-166970' />
+    <nd ref='-166988' />
+    <nd ref='-166972' />
+    <nd ref='-166973' />
+    <nd ref='-166974' />
+    <nd ref='-166975' />
+    <nd ref='-166962' />
+  </way>
+  <way id='-126853' action='modify' visible='true'>
+    <nd ref='-166974' />
+    <nd ref='-166973' />
+    <nd ref='-166985' />
+    <nd ref='-166986' />
+    <nd ref='-166972' />
+    <nd ref='-166988' />
+    <nd ref='-166989' />
+    <nd ref='-166990' />
+    <nd ref='-166991' />
+    <nd ref='-166992' />
+    <nd ref='-166993' />
+    <nd ref='-166994' />
+    <nd ref='-166995' />
+    <nd ref='-166996' />
+    <nd ref='-166997' />
+    <nd ref='-167147' />
+    <nd ref='-166999' />
+    <nd ref='-167000' />
+    <nd ref='-166974' />
+  </way>
+  <way id='-126928' action='modify' visible='true'>
+    <nd ref='-166974' />
+    <nd ref='-166973' />
+  </way>
+  <way id='-126931' action='modify' visible='true'>
+    <nd ref='-166972' />
+    <nd ref='-166988' />
+  </way>
+  <way id='-127011' action='modify' visible='true'>
+    <nd ref='-166997' />
+    <nd ref='-167141' />
+    <nd ref='-167142' />
+    <nd ref='-167143' />
+    <nd ref='-167144' />
+    <nd ref='-167145' />
+    <nd ref='-167146' />
+    <nd ref='-167147' />
+    <nd ref='-166997' />
+  </way>
+  <way id='-127021' action='modify' visible='true'>
+    <nd ref='-167147' />
+    <nd ref='-166997' />
+  </way>
+  <way id='-127115' action='modify' visible='true'>
+    <nd ref='-166994' />
+    <nd ref='-166993' />
+  </way>
+</osm>
