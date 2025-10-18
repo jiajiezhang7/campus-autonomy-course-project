@@ -1,0 +1,32 @@
+# ROS bag files
+*.bag
+*.mcap
+
+# Large data files
+src/testzz/bag/
+src/area_graph_data_parser/include/passage
+
+# Build files
+build/
+devel/
+install/
+log/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+
+# C++
+*.o
+*.a
+*.so
+*.dylib
